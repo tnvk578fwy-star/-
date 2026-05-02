@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صدقة جارية - سبحة إلكترونية</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background-color: #f4f7f6; padding: 50px; }
+        .container { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); max-width: 400px; margin: auto; }
+        h2 { color: #2c3e50; }
+        #counter { font-size: 80px; margin: 20px 0; color: #27ae60; }
+        button { font-size: 20px; padding: 15px 40px; cursor: pointer; border: none; border-radius: 10px; transition: 0.3s; }
+        .btn-count { background-color: #27ae60; color: white; width: 100%; }
+        .btn-reset { background-color: #e74c3c; color: white; margin-top: 10px; font-size: 14px; padding: 10px; }
+        .footer { margin-top: 30px; font-size: 18px; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>السبحة الإلكترونية</h2>
+    <p>صدقة جارية عن روح الفقيد</p>
+    <div id="counter">0</div>
+    <button class="btn-count" onclick="count()">تسبيح</button>
+    <button class="btn-reset" onclick="reset()">إعادة العداد</button>
+</div>
+
+<div class="footer">
+    "فَسَبِّحْ بِحَمْدِ رَبِّكَ ��َكُن مِّنَ السَّاجِدِينَ"
+</div>
+
+<script>
+    let countNum = 0;
+    function count() {
+        countNum++;
+        document.getElementById("counter").innerHTML = countNum;
+    }
+    function reset() {
+        countNum = 0;
+        document.getElementById("counter").innerHTML = countNum;
+    }
+</script>
+
+</body>
+</html>
